@@ -1,0 +1,240 @@
+C:\Visual2022\PUCotizador\PUCotizador\obj\Debug\PUCotizador.csproj.AssemblyReference.cache
+C:\Visual2022\PUCotizador\PUCotizador\obj\Debug\PUCotizador.csproj.CoreCompileInputs.cache
+C:\Visual2022\PUCotizador\PUCotizador\bin\PUCotizador.dll.config
+C:\Visual2022\PUCotizador\PUCotizador\bin\PUCotizador.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\PUCotizador.pdb
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\csc.exe
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\csc.exe.config
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\csc.rsp
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\csi.exe
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\csi.exe.config
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\csi.rsp
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.AppContext.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Collections.Immutable.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Console.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Globalization.Calendars.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.IO.Compression.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.IO.FileSystem.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Net.Http.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Net.Sockets.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Reflection.Metadata.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.ValueTuple.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Xml.XPath.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\vbc.exe
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\vbc.exe.config
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\vbc.rsp
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\VBCSCompiler.exe
+C:\Visual2022\PUCotizador\PUCotizador\bin\roslyn\VBCSCompiler.exe.config
+C:\Visual2022\PUCotizador\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Visual2022\PUCotizador\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Visual2022\PUCotizador\PUCotizador\obj\Debug\PUCotiza.FD922881.Up2Date
+C:\Visual2022\PUCotizador\PUCotizador\obj\Debug\PUCotizador.dll
+C:\Visual2022\PUCotizador\PUCotizador\obj\Debug\PUCotizador.pdb
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\PUCotizador.dll.config
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\PUCotizador.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\PUCotizador.pdb
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\csc.exe
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\csc.exe.config
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\csc.rsp
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\csi.exe
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\csi.exe.config
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\csi.rsp
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.AppContext.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Console.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.IO.Compression.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Net.Http.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Net.Sockets.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.ValueTuple.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Xml.XPath.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\vbc.exe
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\vbc.exe.config
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\vbc.rsp
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\VBCSCompiler.exe
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\obj\Debug\PUCotizador.csproj.AssemblyReference.cache
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\obj\Debug\PUCotizador.csproj.CoreCompileInputs.cache
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\obj\Debug\PUCotiza.FD922881.Up2Date
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\obj\Debug\PUCotizador.dll
+C:\Users\sophi\Downloads\PUCotizador\PUCotizador\PUCotizador\obj\Debug\PUCotizador.pdb
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\PUCotizador.dll.config
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\PUCotizador.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\PUCotizador.pdb
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csc.exe
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csc.exe.config
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csc.rsp
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csi.exe
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csi.exe.config
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csi.rsp
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.AppContext.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Console.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.Compression.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Net.Http.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Net.Sockets.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.ValueTuple.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.XPath.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\vbc.exe
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\vbc.exe.config
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\vbc.rsp
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\VBCSCompiler.exe
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.csproj.AssemblyReference.cache
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.csproj.CoreCompileInputs.cache
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotiza.FD922881.Up2Date
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.pdb
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\Newtonsoft.Json.dll
+C:\Users\sophi\Downloads\PUCotizador\COTIZADOR ONDULADAS\PUCotizador\bin\Newtonsoft.Json.xml
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\PUCotizador.dll.config
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\PUCotizador.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\PUCotizador.pdb
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csc.exe
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csc.exe.config
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csc.rsp
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csi.exe
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csi.exe.config
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\csi.rsp
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.AppContext.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Collections.Immutable.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Console.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Globalization.Calendars.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.Compression.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.FileSystem.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Net.Http.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Net.Sockets.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Reflection.Metadata.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.ValueTuple.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.XPath.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\vbc.exe
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\vbc.exe.config
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\vbc.rsp
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\VBCSCompiler.exe
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\roslyn\VBCSCompiler.exe.config
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\Newtonsoft.Json.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\Newtonsoft.Json.xml
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.csproj.AssemblyReference.cache
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.csproj.CoreCompileInputs.cache
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotiza.FD922881.Up2Date
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.dll
+C:\Visual Studio 24\APP COTIZADOR WEB FIN\COTIZADOR ONDULADAS\PUCotizador\obj\Debug\PUCotizador.pdb

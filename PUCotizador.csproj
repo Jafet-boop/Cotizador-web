@@ -1,0 +1,375 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{48BD1F18-D55C-4DE8-B592-5AAC79FCCB66}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PUCotizador</RootNamespace>
+    <AssemblyName>PUCotizador</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Global.asax" />
+    <Content Include="Imagenes\FRANCES1.jpg" />
+    <Content Include="Imagenes\logotipo.png" />
+    <Content Include="Imagenes\ONDULADA1.jpg" />
+    <Content Include="Imagenes\ramavebki.png" />
+    <Content Include="Login.aspx" />
+    <Content Include="Paginas\Administrador\EditarCostos.aspx" />
+    <Content Include="Paginas\Administrador\EditarInventario.aspx" />
+    <Content Include="Paginas\Administrador\EditarUsuario.aspx" />
+    <Content Include="Paginas\Administrador\ElegirCortina.aspx" />
+    <Content Include="Paginas\Administrador\EliminarUsuario.aspx" />
+    <Content Include="Paginas\Administrador\Index.aspx" />
+    <Content Include="Paginas\Administrador\MostarInventario.aspx" />
+    <Content Include="Paginas\Administrador\Mostrar-ListaCotizaciones.aspx" />
+    <Content Include="Paginas\Administrador\Mostrar-ListaCotizacionesFrancesas.aspx" />
+    <Content Include="Paginas\Administrador\MostrarCostos.aspx" />
+    <Content Include="Paginas\Administrador\MostrarUsuarios.aspx" />
+    <Content Include="Paginas\Administrador\Nueva-Marca.aspx" />
+    <Content Include="Paginas\Administrador\Nuevo-Color.aspx" />
+    <Content Include="Paginas\Administrador\Nuevo-Modelo.aspx" />
+    <Content Include="Paginas\Administrador\NuevoUsuario.aspx" />
+    <Content Include="Paginas\Administrador\Ver-Cortina-Francesa.aspx" />
+    <Content Include="Paginas\Administrador\Ver-Cortina-Ondulada.aspx" />
+    <Content Include="Paginas\Administrador\Ver-Desglose-Francesas.aspx" />
+    <Content Include="Paginas\Administrador\Ver-Desglose.aspx" />
+    <Content Include="Paginas\Cliente\Cotizacion.aspx" />
+    <Content Include="Paginas\Cliente\Cotizaciones-Realizadas.aspx" />
+    <Content Include="Paginas\Cliente\CotizacionFrancesas.aspx" />
+    <Content Include="Paginas\Cliente\Detalles-Cortina-Francesa.aspx" />
+    <Content Include="Paginas\Cliente\Detalles-Cortina-Ondulada.aspx" />
+    <Content Include="Paginas\Cliente\InsertFrancesas.aspx" />
+    <Content Include="Paginas\Cliente\InsertOnduladas.aspx" />
+    <Content Include="Paginas\Cliente\Selector.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLL\COnduladasBLL.cs" />
+    <Compile Include="BLL\DesgloseBLL.cs" />
+    <Compile Include="BLL\FCotizacionBLL.cs" />
+    <Compile Include="BLL\FDesgloseBLL.cs" />
+    <Compile Include="BLL\FrancesBLL.cs" />
+    <Compile Include="BLL\OnduladasBLL.cs" />
+    <Compile Include="BLL\UsuariosBLL.cs" />
+    <Compile Include="DAL\COnduladasDAL.cs" />
+    <Compile Include="DAL\DesgloseDAL.cs" />
+    <Compile Include="DAL\FCotizacionDAL.cs" />
+    <Compile Include="DAL\FDesgloseDAL.cs" />
+    <Compile Include="DAL\FrancesDAL.cs" />
+    <Compile Include="DAL\OnduladasDAL.cs" />
+    <Compile Include="DAL\UsuariosDAL.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EditarCostos.aspx.cs">
+      <DependentUpon>EditarCostos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EditarCostos.aspx.designer.cs">
+      <DependentUpon>EditarCostos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EditarInventario.aspx.cs">
+      <DependentUpon>EditarInventario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EditarInventario.aspx.designer.cs">
+      <DependentUpon>EditarInventario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EditarUsuario.aspx.cs">
+      <DependentUpon>EditarUsuario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EditarUsuario.aspx.designer.cs">
+      <DependentUpon>EditarUsuario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\ElegirCortina.aspx.cs">
+      <DependentUpon>ElegirCortina.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\ElegirCortina.aspx.designer.cs">
+      <DependentUpon>ElegirCortina.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EliminarUsuario.aspx.cs">
+      <DependentUpon>EliminarUsuario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\EliminarUsuario.aspx.designer.cs">
+      <DependentUpon>EliminarUsuario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Index.aspx.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Index.aspx.designer.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\MostarInventario.aspx.cs">
+      <DependentUpon>MostarInventario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\MostarInventario.aspx.designer.cs">
+      <DependentUpon>MostarInventario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Mostrar-ListaCotizaciones.aspx.cs">
+      <DependentUpon>Mostrar-ListaCotizaciones.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Mostrar-ListaCotizaciones.aspx.designer.cs">
+      <DependentUpon>Mostrar-ListaCotizaciones.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Mostrar-ListaCotizacionesFrancesas.aspx.cs">
+      <DependentUpon>Mostrar-ListaCotizacionesFrancesas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Mostrar-ListaCotizacionesFrancesas.aspx.designer.cs">
+      <DependentUpon>Mostrar-ListaCotizacionesFrancesas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\MostrarCostos.aspx.cs">
+      <DependentUpon>MostrarCostos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\MostrarCostos.aspx.designer.cs">
+      <DependentUpon>MostrarCostos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\MostrarUsuarios.aspx.cs">
+      <DependentUpon>MostrarUsuarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\MostrarUsuarios.aspx.designer.cs">
+      <DependentUpon>MostrarUsuarios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Nueva-Marca.aspx.cs">
+      <DependentUpon>Nueva-Marca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Nueva-Marca.aspx.designer.cs">
+      <DependentUpon>Nueva-Marca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Nuevo-Color.aspx.cs">
+      <DependentUpon>Nuevo-Color.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Nuevo-Color.aspx.designer.cs">
+      <DependentUpon>Nuevo-Color.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Nuevo-Modelo.aspx.cs">
+      <DependentUpon>Nuevo-Modelo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Nuevo-Modelo.aspx.designer.cs">
+      <DependentUpon>Nuevo-Modelo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\NuevoUsuario.aspx.cs">
+      <DependentUpon>NuevoUsuario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\NuevoUsuario.aspx.designer.cs">
+      <DependentUpon>NuevoUsuario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Cortina-Francesa.aspx.cs">
+      <DependentUpon>Ver-Cortina-Francesa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Cortina-Francesa.aspx.designer.cs">
+      <DependentUpon>Ver-Cortina-Francesa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Cortina-Ondulada.aspx.cs">
+      <DependentUpon>Ver-Cortina-Ondulada.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Cortina-Ondulada.aspx.designer.cs">
+      <DependentUpon>Ver-Cortina-Ondulada.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Desglose-Francesas.aspx.cs">
+      <DependentUpon>Ver-Desglose-Francesas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Desglose-Francesas.aspx.designer.cs">
+      <DependentUpon>Ver-Desglose-Francesas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Desglose.aspx.cs">
+      <DependentUpon>Ver-Desglose.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Administrador\Ver-Desglose.aspx.designer.cs">
+      <DependentUpon>Ver-Desglose.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Cotizacion.aspx.cs">
+      <DependentUpon>Cotizacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Cotizacion.aspx.designer.cs">
+      <DependentUpon>Cotizacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Cotizaciones-Realizadas.aspx.cs">
+      <DependentUpon>Cotizaciones-Realizadas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Cotizaciones-Realizadas.aspx.designer.cs">
+      <DependentUpon>Cotizaciones-Realizadas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\CotizacionFrancesas.aspx.cs">
+      <DependentUpon>CotizacionFrancesas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\CotizacionFrancesas.aspx.designer.cs">
+      <DependentUpon>CotizacionFrancesas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Detalles-Cortina-Francesa.aspx.cs">
+      <DependentUpon>Detalles-Cortina-Francesa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Detalles-Cortina-Francesa.aspx.designer.cs">
+      <DependentUpon>Detalles-Cortina-Francesa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Detalles-Cortina-Ondulada.aspx.cs">
+      <DependentUpon>Detalles-Cortina-Ondulada.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Detalles-Cortina-Ondulada.aspx.designer.cs">
+      <DependentUpon>Detalles-Cortina-Ondulada.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\InsertFrancesas.aspx.cs">
+      <DependentUpon>InsertFrancesas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\InsertFrancesas.aspx.designer.cs">
+      <DependentUpon>InsertFrancesas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\InsertOnduladas.aspx.cs">
+      <DependentUpon>InsertOnduladas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\InsertOnduladas.aspx.designer.cs">
+      <DependentUpon>InsertOnduladas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Selector.aspx.cs">
+      <DependentUpon>Selector.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\Cliente\Selector.aspx.designer.cs">
+      <DependentUpon>Selector.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Models\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>59150</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:59150/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
